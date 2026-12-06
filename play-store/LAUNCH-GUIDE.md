@@ -97,7 +97,7 @@ Las fichas son decorativas y no tienen valor monetario real. No necesitas crear 
 
 En español e inglés.
 
-Powered by Eclat Universe · © 2026 Only Dominos
+Powered by Mela Group & Eclat Universe · © 2026 Only Dominos
 ```
 
 English listing (optional, add as a translation):
