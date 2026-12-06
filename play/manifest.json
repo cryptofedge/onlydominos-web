@@ -1,0 +1,33 @@
+{
+  "name": "Only Dominos",
+  "short_name": "Only Dominos",
+  "description": "Dominó dominicano auténtico en parejas 2v2, con reglas de patio. Donde se demuestra quién sabe jugar.",
+  "start_url": "/play/",
+  "id": "/play/",
+  "scope": "/play/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0b0d0c",
+  "theme_color": "#0b0d0c",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/assets/playstore/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/playstore/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/playstore/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
