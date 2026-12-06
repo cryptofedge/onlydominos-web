@@ -54,7 +54,9 @@ A live site updates about a minute after its repo is pushed; the Play Store app 
 
 The logo master is `branding/only-dominos-logo-4k.png` in the private repo (a double-six tile; keep it a double six).
 `python branding/make_brand_assets.py onlydominos-web` rebuilds `assets/logo.png`, the favicons, the link-preview image,
-the app icons and the Play feature graphic from it. Icons always show the whole logo.
+the app icons and the Play feature graphic from it. Large images (site header, link preview, feature graphic) show the
+whole logo; icons (favicon, iPhone bookmark icon, app and Play Store icons) show only the logo's double-six tile,
+because the lettering can't be read that small. Don't crop or redraw the logo any other way.
 
 ## Game rules (as built in October 2026)
 

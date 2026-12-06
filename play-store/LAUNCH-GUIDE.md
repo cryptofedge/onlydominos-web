@@ -18,7 +18,7 @@ a new Android upload is only needed if the wrapper itself changes.
 | Digital Asset Links (lets the app hide the browser bar) | https://lamesadeldomino.com/.well-known/assetlinks.json — new upload key `CD:82:3F:89:…:54:69:69` plus the original `18:48:74:1F:…:98:4E:AF` |
 | **Android app, ready to upload** (built 2026-10-18 with Bubblewrap 1.27) | `Downloads\lamesadeldomino-android\app-release-bundle.aab` — version code 2, version 1.0.0, targets Android 16 (API 36), runs on Android 7.0+ |
 | Privacy policy URL | https://lamesadeldomino.com/privacy.html |
-| Play icon 512×512 (Only Dominos logo) | `assets/playstore/icon-512.png` |
+| Play icon 512×512 (the logo's double-six tile; the store shows the name next to it) | `assets/playstore/icon-512.png` |
 | Feature graphic 1024×500 (Only Dominos logo) | `assets/playstore/feature-graphic.png` |
 | 4 screenshots, 1920×1080 (the app runs in landscape) | `assets/playstore/screenshot-1-mesa.jpg`, `-2-salon.jpg`, `-3-victoria.jpg`, `-4-coleccion.jpg` |
 
@@ -135,7 +135,7 @@ messages and voice audio, and `privacy.html` must stop saying nothing leaves the
 1. **Store listing** (Play Console → *Grow users → Store presence → Main store listing*): app name **Only Dominos**, the short
    and full descriptions above, the new icon, feature graphic and screenshots from `assets/playstore/`. Save → *Publishing
    overview* → send for review. Testers see the new name and art in the store; the app itself is unchanged.
-2. **Android rebuild** (later; confirm the icon first): change `twa-manifest.json` → `name` and `launcherName` to *Only Dominos*,
+2. **Android rebuild** (later; the icon is decided: the double-six tile, `icon-512.png` + `icon-512-maskable.png`): change `twa-manifest.json` → `name` and `launcherName` to *Only Dominos*,
    `host` to `onlydominos.com`, the icon URLs to `https://onlydominos.com/assets/playstore/…`; bump the version code; build and
    sign with the same upload key; upload to Closed testing. `assetlinks.json` is already on this site with the same fingerprints.
 3. After the rebuilt app is live, point lamesadeldomino.com at onlydominos.com and retire the old site repo.
