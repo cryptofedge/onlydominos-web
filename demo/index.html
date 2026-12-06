@@ -3,88 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Acceso a la Demo — Only Dominos</title>
+<title>Vista previa · Only Dominos</title>
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16679f">
 <link rel="icon" type="image/png" sizes="512x512" href="../assets/favicon.png">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --gold: #d4af37;
-    --gold-light: #f3dfa0;
-    --black: #0a0a0c;
-    --emerald-soft: #123b2c;
-    --ivory: #f2ead9;
-    --ivory-dim: #cfc6b2;
-    --maroon: #3a0d16;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  body{
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    text-align:center;
-    padding: 24px;
-    background: radial-gradient(ellipse at 50% 20%, rgba(212,175,55,0.14), transparent 55%), radial-gradient(ellipse at 50% 100%, rgba(13,51,39,0.5), transparent 60%), var(--black);
-    color: var(--ivory);
-    font-family:'Inter', sans-serif;
-  }
-  .card{max-width: 420px; width:100%;}
-  img{width:240px; max-width:80%; margin: 0 auto 20px; filter: drop-shadow(0 10px 24px rgba(212,175,55,0.25));}
-  h1{font-family:'Cinzel', serif; color: var(--gold-light); font-size: 1.5rem; margin-bottom: 10px;}
-  p{color: var(--ivory-dim); margin-bottom: 26px; line-height:1.6; font-size:.92rem;}
-  form{display:flex; flex-direction:column; gap:14px;}
-  input{
-    padding: 13px 18px;
-    border-radius: 12px;
-    border: 1px solid rgba(212,175,55,0.4);
-    background: rgba(255,255,255,0.04);
-    color: var(--ivory);
-    font-family: 'Inter', sans-serif;
-    font-size: 1rem;
-    text-align:center;
-  }
-  input::placeholder{color: var(--ivory-dim); opacity:.7;}
-  input:focus{outline: 2px solid var(--gold); outline-offset: 1px;}
-  button{
-    cursor:pointer;
-    border:none;
-    padding: 13px 18px;
-    border-radius: 999px;
-    font-family:'Cinzel', serif;
-    font-weight:600;
-    font-size: 1rem;
-    background: linear-gradient(180deg, var(--gold-light), var(--gold) 60%, #a3792f);
-    color: #241a03;
-  }
-  .error{
-    display:none;
-    color: #e58a8a;
-    font-size: .85rem;
-    margin-top: -4px;
-  }
-  .error.show{display:block;}
-  .back{
-    display:inline-block;
-    margin-top: 26px;
-    color: var(--ivory-dim);
-    font-size: .85rem;
-    text-decoration:none;
-  }
+  /* The game's front door: sky-blue floor, the logo on the blue table, one white card. */
+  :root{--ink:#1c2b38;--muted:#5b6e7d;--accent:#1f86cf;--accent-dark:#16679f;--hover:#2f95dc;--accent-text:#146aa6;--soft:#e6f3fb}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{min-height:100vh;display:grid;place-items:center;padding:24px;font:16px/1.5 Inter,Arial,sans-serif;color:var(--ink);
+    background:#6bbbe8 url('../assets/floor.webp') center/cover no-repeat;-webkit-font-smoothing:antialiased}
+  .table{width:100%;max-width:480px;padding:34px 26px 30px;border-radius:18px;text-align:center;
+    background:#2b88c8 url('../assets/table.webp') center/cover no-repeat;box-shadow:18px 22px 0 rgba(12,56,92,.28)}
+  .logo{display:block;width:250px;max-width:80%;height:auto;margin:0 auto 22px;
+    filter:drop-shadow(0 2px 1px rgba(8,38,66,.7)) drop-shadow(0 0 8px rgba(8,38,66,.55)) drop-shadow(0 0 22px rgba(8,38,66,.3))}
+  .card{padding:24px 24px 18px;border-radius:18px;background:#fff;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.08),0 10px 28px rgba(0,0,0,.2)}
+  h1{font-size:24px;font-weight:800;line-height:1.2}
+  p{margin:6px 0 16px;font-size:15px;color:var(--muted)}
+  form{display:flex;flex-direction:column;gap:10px}
+  label{font-size:13px;font-weight:600;color:var(--muted)}
+  input{width:100%;height:52px;padding:0 14px;border:2px solid #c9e1f0;border-radius:12px;background:#fff;color:var(--ink);font:500 17px Inter,sans-serif}
+  input:focus{outline:none;border-color:var(--accent)}
+  button{height:56px;border:0;border-radius:14px;background:var(--accent);color:#fff;font:700 18px Inter,sans-serif;cursor:pointer;
+    box-shadow:0 3px 0 var(--accent-dark);transition:background-color .15s,transform .15s}
+  button:hover{background:var(--hover)}
+  button:active{transform:translateY(1px)}
+  button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px var(--accent)}
+  .error{display:none;font-size:14px;font-weight:600;color:#b3261e}
+  .error.show{display:block}
+  .back{display:block;margin-top:14px;text-align:center;font-size:15px;font-weight:600;color:var(--accent-text);text-underline-offset:3px;padding:6px}
 </style>
 </head>
 <body>
-  <div class="card">
-    <img src="../assets/logo.png" alt="Only Dominos">
-    <h1>Acceso a la Demo</h1>
-    <p>Esta es una versión de vista previa. Ingresa la contraseña para entrar.</p>
-    <form id="gate-form" autocomplete="off">
-      <input type="password" id="pw" placeholder="Contraseña" autofocus>
-      <div class="error" id="err">Contraseña incorrecta. Intenta de nuevo.</div>
-      <button type="submit">Entrar</button>
-    </form>
-    <a class="back" href="../">Volver al sitio</a>
-  </div>
+  <main class="table">
+    <img class="logo" src="../assets/logo.png" alt="Only Dominos" width="1200" height="578">
+    <div class="card">
+      <h1>Vista previa</h1>
+      <p>El juego todavía está en pruebas. Escribe la contraseña de acceso para entrar.</p>
+      <form id="gate-form" autocomplete="off">
+        <label for="pw">Contraseña de acceso</label>
+        <input type="password" id="pw" autofocus>
+        <div class="error" id="err" role="alert">Esa no es la contraseña. Prueba otra vez.</div>
+        <button type="submit">Entrar</button>
+      </form>
+      <a class="back" href="../">Volver al sitio</a>
+    </div>
+  </main>
 
 <script>
   document.getElementById('gate-form').addEventListener('submit', function(e){

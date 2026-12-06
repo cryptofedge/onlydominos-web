@@ -1,101 +1,86 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de Privacidad — Only Dominos</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Only Dominos</title>
 <meta name="description" content="Política de privacidad de Only Dominos.">
-<link rel="icon" href="/assets/playstore/icon-192.png">
+<meta name="theme-color" content="#16679f">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --gold: #d4af37;
-    --gold-light: #f3dfa0;
-    --black: #0a0a0c;
-    --black-soft: #121214;
-    --ivory: #f2ead9;
-    --ivory-dim: #cfc6b2;
-  }
-  *{box-sizing:border-box;}
-  body{
-    margin:0;
-    background: var(--black);
-    color: var(--ivory);
-    font-family: 'Inter', sans-serif;
-    line-height: 1.7;
-  }
-  .wrap{
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 56px 24px 96px;
-  }
-  a{color: var(--gold-light);}
-  h1{
-    font-family: 'Cinzel', serif;
-    color: var(--gold-light);
-    font-size: clamp(1.6rem, 4vw, 2.2rem);
-    margin-bottom: 4px;
-  }
-  .updated{
-    color: var(--ivory-dim);
-    font-size: 0.9rem;
-    margin-bottom: 40px;
-  }
-  h2{
-    font-family: 'Cinzel', serif;
-    color: var(--gold);
-    font-size: 1.2rem;
-    margin-top: 40px;
-    margin-bottom: 12px;
-  }
-  p, li{color: var(--ivory-dim);}
-  ul{padding-left: 20px;}
-  .back{
-    display:inline-block;
-    margin-bottom: 32px;
-    color: var(--ivory-dim);
-    text-decoration:none;
-    font-size: 0.9rem;
-  }
-  .back:hover{color: var(--gold-light);}
+  /* Same colours as the game and the home page. */
+  :root{--ink:#1c2b38;--muted:#5b6e7d;--body:#34495a;--accent-dark:#16679f;--accent-text:#146aa6;--soft:#e6f3fb;--line:#d6e8f3}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font:16px/1.7 Inter,Arial,sans-serif;color:var(--body);background:#fff;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent-text)}
+  header{background:var(--accent-dark)}
+  .bar{max-width:760px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .bar img{display:block;height:46px;width:auto;filter:drop-shadow(0 2px 1px rgba(8,38,66,.7)) drop-shadow(0 0 8px rgba(8,38,66,.55))}
+  .bar a.back{color:#fff;font-weight:600;font-size:15px;text-decoration:none;padding:10px 4px}
+  .bar a.back:hover{text-decoration:underline;text-underline-offset:3px}
+  a:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #1f86cf;border-radius:4px}
+  main{max-width:760px;margin:0 auto;padding:48px 24px 88px}
+  h1{color:var(--ink);font-size:clamp(28px,5vw,38px);font-weight:800;line-height:1.2}
+  .updated{color:var(--muted);font-size:14px;margin:6px 0 32px}
+  h2{color:var(--ink);font-size:20px;font-weight:700;margin:36px 0 10px}
+  p+p,p+ul,ul+p{margin-top:12px}
+  ul{padding-left:22px}
+  li+li{margin-top:6px}
+  strong{color:var(--ink)}
+  .note{margin-top:28px;padding:16px 18px;border-radius:14px;background:var(--soft);border:1px solid var(--line)}
+  footer{border-top:1px solid var(--line);padding:22px 24px;text-align:center;color:var(--muted);font-size:14px}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <a class="back" href="/">&larr; Volver al sitio</a>
-  <h1>Política de Privacidad</h1>
+<header>
+  <nav class="bar" aria-label="Principal">
+    <a href="/" aria-label="Only Dominos, inicio"><img src="assets/logo.png" alt="Only Dominos" width="1200" height="578"></a>
+    <a class="back" href="/">Volver al sitio</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Política de privacidad</h1>
   <p class="updated">Última actualización: 6 de diciembre de 2026</p>
 
-  <p>Only Dominos ("el Juego", "nosotros"; antes llamado La Mesa del Dominó) es un juego de dominó con fines de entretenimiento. Esta política explica qué información se guarda cuando usas el Juego, ya sea en la web o instalado desde Google Play.</p>
+  <p>Only Dominos ("el Juego"; antes llamado La Mesa del Dominó) es un juego de dominó para pasar el rato. Esta política explica qué información se guarda cuando juegas, en la web o en la app de Google Play.</p>
 
-  <h2>Qué información se guarda</h2>
-  <p>El Juego no requiere crear una cuenta. Cuando registras un perfil (apodo y contraseña locales) o entras como invitado, esa información se guarda <strong>únicamente en el almacenamiento local de tu navegador o dispositivo</strong> (localStorage). Esto incluye:</p>
+  <h2>Qué se guarda, y dónde</h2>
+  <p>El Juego no tiene cuentas en línea. Cuando creas un perfil (apodo y contraseña) o entras como invitado, todo se guarda <strong>solo en el almacenamiento local de tu navegador o de tu teléfono</strong>:</p>
   <ul>
-    <li>Tu apodo y, si pones una foto, tu retrato pintado: la pintura se hace en tu propio dispositivo y solo se guarda la pintura, nunca la foto original</li>
-    <li>Tu progreso: nivel, partidas jugadas, racha y mejores jugadas</li>
-    <li>Tus preferencias de estilo de mesa y ajustes de sonido</li>
+    <li>Tu apodo y tu contraseña local. La contraseña no se guarda tal cual: se guarda una huella cifrada que solo sirve para comprobarla en ese mismo dispositivo.</li>
+    <li>Si pones una foto, tu retrato pintado. La pintura se hace en tu propio dispositivo y solo se guarda la pintura, nunca la foto original.</li>
+    <li>Tus números de juego: partidas, ganadas y perdidas, rachas, capicúas, tranques y un historial de tus últimas partidas.</li>
+    <li>Tus ajustes: idioma, nivel de los rivales y sonido.</li>
   </ul>
-  <p>Esta información <strong>no se envía a ningún servidor nuestro</strong> ni se comparte con terceros. Si borras los datos del navegador o desinstalas la app, esta información se pierde de forma permanente y no podemos recuperarla.</p>
+  <p>Nada de esto se envía a un servidor nuestro ni se comparte con nadie. Si borras los datos del navegador o desinstalas la app, se pierde para siempre y no lo podemos recuperar.</p>
 
-  <h2>Qué información NO recopilamos</h2>
+  <h2>Qué no recogemos</h2>
   <ul>
-    <li>No pedimos ni almacenamos datos de pago o tarjetas — las fichas dentro del juego son decorativas, sin valor monetario real y no se pueden comprar ni canjear.</li>
-    <li>No recopilamos nombre real, dirección, ubicación precisa, ni contactos.</li>
-    <li>No usamos el apodo o la contraseña local para ninguna otra cuenta o servicio: son solo un identificador dentro de este juego, guardado en tu propio dispositivo.</li>
+    <li>No hay pagos, compras ni apuestas, así que no pedimos datos de tarjeta ni de banco.</li>
+    <li>No pedimos tu nombre real, tu dirección, tu ubicación ni tus contactos.</li>
+    <li>Tu apodo y tu contraseña local solo sirven dentro de este juego. No uses una contraseña que tengas en otra cuenta.</li>
   </ul>
+
+  <h2>Lista de "avísame cuando salga"</h2>
+  <p>Si te apuntas en la página principal, tu correo (y el usuario que te gustaría, si lo pones) se envía a Formspree, el servicio que recibe ese formulario. Solo lo usamos para avisarte cuando la app salga en las tiendas. Si quieres que lo borremos, escríbenos.</p>
 
   <h2>Publicidad</h2>
   <p>El Juego no muestra anuncios.</p>
 
   <h2>Menores de edad</h2>
-  <p>El Juego no recopila información personal identificable de nadie, incluyendo menores de edad, ya que todos los datos permanecen en el dispositivo del usuario.</p>
+  <p>El Juego no recoge información personal de nadie, menores incluidos: todo lo que guarda se queda en el dispositivo de quien juega.</p>
 
   <h2>Cambios a esta política</h2>
-  <p>Si esta política cambia, actualizaremos la fecha al inicio de esta página.</p>
+  <p>Si esta política cambia, actualizaremos la fecha de arriba.</p>
 
   <h2>Contacto</h2>
-  <p>Si tienes preguntas sobre esta política, puedes escribirnos a <a href="mailto:losiconosdelabachata@gmail.com">losiconosdelabachata@gmail.com</a>.</p>
-</div>
+  <p>Si tienes preguntas, escríbenos a <a href="mailto:losiconosdelabachata@gmail.com">losiconosdelabachata@gmail.com</a>.</p>
+</main>
+
+<footer>© 2026 Only Dominos · Sin apuestas y sin valor monetario real</footer>
 </body>
 </html>

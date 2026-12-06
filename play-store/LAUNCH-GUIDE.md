@@ -20,9 +20,9 @@ a new Android upload is only needed if the wrapper itself changes.
 | Privacy policy URL | https://lamesadeldomino.com/privacy.html |
 | Play icon 512×512 (the logo's double-six tile; the store shows the name next to it) | `assets/playstore/icon-512.png` |
 | Feature graphic 1024×500 (Only Dominos logo) | `assets/playstore/feature-graphic.png` |
-| 4 screenshots, 1920×1080 (the app runs in landscape) | `assets/playstore/screenshot-1-mesa.jpg`, `-2-salon.jpg`, `-3-victoria.jpg`, `-4-coleccion.jpg` |
+| 4 screenshots, 1920×1080 (the app runs in landscape) | `assets/playstore/screenshot-1-mesa.jpg`, `-2-inicio.jpg`, `-3-victoria.jpg`, `-4-registro.jpg` (real captures of the sky-blue game, 2026-12-06) |
 
-Checked on 2026-10-16 in the live game: guest entry works, the profile is saved only on the device, chips are decorative,
+Checked on 2026-10-16 in the live game: guest entry works, the profile is saved only on the device,
 there are no ads and no purchases, and the online-tables screen says *"Las mesas en línea no están disponibles en esta copia
 del juego"* — so the app is single-player against the computer.
 
@@ -71,29 +71,26 @@ Dominó dominicano por parejas, con reglas de patio. Sin apuestas ni anuncios.
 ```
 Only Dominos — donde se demuestra quién sabe jugar.
 
-Dominó dominicano auténtico, por parejas, en una mesa como la ves desde tu silla: fieltro, madera y fichas que puedes acercar con el zoom.
+Dominó dominicano auténtico, por parejas, en una mesa azul como la ves desde tu silla, con fichas grandes y claras.
 
 REGLAS DE PATIO
-• El doble seis abre la primera mano
+• El doble seis abre cada mano
 • Bonos: pase corrido (25), me acuesto (50) y capicúa (25)
 • Tranque: gana la pareja con menos puntos
-• Mesa en serpiente con esquinas reales
+• La línea de fichas se acerca sola para que siempre veas cada punto
 • La primera pareja en llegar a 200 puntos gana
 
 JUEGA EN PAREJA
 • Tú y tu compañera contra dos rivales de la computadora
-• Rivales con estrategia: sueltan las fichas pesadas y trancan a quien pasó
-• Elige rivales relajados, clásicos o afilados
+• Elige rivales Fácil, Normal o Difícil: desde los que juegan suelto hasta los que cuentan los pases y piensan varias jugadas
 • Pistas en tu turno cuando las necesites
 
-TU ESTILO
-• Tu foto en la mesa: un retrato pintado, o tus iniciales en oro
-• Colección gratis de fichas y tapetes
-• Experiencia y niveles
-• Peñas de barrio: guerras de peñas contra la computadora
+TU PERFIL
+• Tu foto en la mesa: un retrato pintado, o tus iniciales
+• Tus números: partidas, ganadas, rachas, capicúas y tranques
 
 SIN APUESTAS, SIN ANUNCIOS, SIN COMPRAS
-Las fichas son decorativas y no tienen valor monetario real. No necesitas crear una cuenta: tu perfil se guarda solo en tu teléfono.
+Nada se compra y nada tiene valor monetario real. No necesitas crear una cuenta: tu perfil se guarda solo en tu teléfono.
 
 En español e inglés.
 
@@ -113,10 +110,10 @@ English listing (optional, add as a translation):
 - **Privacy policy:** https://onlydominos.com/privacy.html
 - **Ads:** No ads.
 - **App access:** All functionality is available without special access (players can enter as a guest).
-- **Target audience:** **18 and over** recommended — the decorative chips and felt can pull a younger audience into Google's
-  stricter Families rules. 13+ is possible, but expect more review questions.
+- **Target audience:** **18 and over** is still the answer with the fewest review questions. 13+ is now reasonable too: there
+  are no chips, coins or casino looks any more, just dominoes on a table.
 - **Content rating (IARC), category Game:** no violence, no sexual content, no bad language, no drugs.
-  *Simulated gambling:* **No** — there are no casino games and no betting; chips are decorative. *Users interact / chat:* **No** (online tables are off in this copy). *Shares location:* No.
+  *Simulated gambling:* **No** — there are no casino games, no chips and no betting. *Users interact / chat:* **No** (online tables are off in this copy). *Shares location:* No.
   *Digital purchases:* No.
 - **Data safety:** **No data collected and no data shared.** The nickname, local password, photo painting and progress stay in the
   phone's own storage and are never sent to a server. No ads, no analytics, no payments.
