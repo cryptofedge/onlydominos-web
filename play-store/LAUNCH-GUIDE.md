@@ -71,7 +71,7 @@ Dominó dominicano por parejas, con reglas de patio. Sin apuestas ni anuncios.
 ```
 Only Dominos — donde se demuestra quién sabe jugar.
 
-Dominó dominicano auténtico, por parejas, en una mesa azul como la ves desde tu silla, con fichas grandes y claras.
+Dominó dominicano auténtico, por parejas, en una mesa de madera como la ves desde tu silla, con fichas negras grandes y claras.
 
 REGLAS DE PATIO
 • El doble seis abre cada mano
@@ -142,6 +142,29 @@ Their table chat is built to keep things friendly:
   id, the reason, the table code, the time, the reporter's nickname and **that table's last 20 chat lines** (with the real words,
   so the report can be judged). Reporting also blocks the player.
 
+### Version 4 is built (2026-12-09)
+
+- **File to upload:** `C:\Users\Fellito Rodriguez\Downloads\onlydominos-android\app-release-bundle.aab`
+  (`app-release-signed.apk` next to it is for trying on your own phone).
+- Version code **4**, version name **1.1.0**, package `com.lamesadeldomino.twa`, name **Only Dominos**, opens
+  `https://onlydominos.com/play/` in landscape.
+- Signed with the same key as version 3: `lamesadeldomino-android-package-v3\signing.keystore`, alias `lamesadeldomino-release`,
+  SHA-256 `18:48:74:1F:…:09:98:4E:AF`. Google's Digital Asset Links check for onlydominos.com returns *linked* for it.
+- To build it again, run `build-signed.ps1` in that folder (it asks for the two passwords). Bubblewrap's Java is set to
+  `C:/Users/Public/jdk17`, a link to `C:\Program Files\Microsoft\jdk-17…`: the signing step breaks on paths with spaces.
+
+Upload it in Play Console to the same track as version 3: *Test and release → (your track) → Create new release* → upload the
+`.aab` → paste the release notes → *Next* → *Save and publish*. Release notes (paste-ready):
+
+```
+<es-US>
+Ahora somos Only Dominos: mesa de madera, fichas negras y un atril para cada jugador. Nuevo: mesas privadas en línea con amigos. Abre una mesa, comparte el código y jueguen por parejas. El chat tiene filtro de palabras, silenciar, bloquear y reportar.
+</es-US>
+<en-US>
+We are now Only Dominos: a wooden table, black tiles and a rack for every player. New: private online tables with friends. Open a table, share the code and play in pairs. The chat has a word filter, mute, block and report.
+</en-US>
+```
+
 With version 4, update all of these:
 - *Users interact / chat:* **Yes** (text only, private tables with people who have the code, with the filter, mute, block and
   report described above).
@@ -170,5 +193,7 @@ With version 4, update all of these:
 - [ ] App created in Play Console; `.aab` uploaded to Closed testing with Play App Signing
 - [ ] Google's app-signing SHA-256 added to `assetlinks.json` and the site republished
 - [ ] Installed from the testers' link: full screen, landscape, no address bar
+- [x] Version 4 (opens onlydominos.com, online tables) built and signed with the version 3 key (2026-12-09)
+- [ ] Version 4 uploaded, with Users interact, Data safety and the privacy URL updated in the same release
 - [ ] App content forms and Store listing complete
 - [ ] 12+ testers opted in for 14 days → apply for production access → promote the release
