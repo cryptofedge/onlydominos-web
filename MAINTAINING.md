@@ -13,6 +13,7 @@ lamesadeldomino.com) stays up only until the Play Store app opens onlydominos.co
 | Game build players get (`/play/` and the password-protected `/demo/`) | `demo/app/` | yes (built copy only) |
 | Game **source code** | private repo `cryptofedge/la-mesa-del-domino`, folder `game-web/` (its `README.md` explains the code) | **no** |
 | Logo masters and the script that makes every icon from them | private repo, folder `branding/` | **no** |
+| Online tables server (Cloudflare Worker `onlydominos-rooms`; deploy with `npm run deploy` after `npx wrangler login --device`) | private repo, folder `rooms-server/` | **no** |
 | Android app project + `.aab` | `Downloads\lamesadeldomino-android\` | **no** |
 | Play Store **upload key** + its passwords | `Documents\lamesadeldomino-keys\` | **never**: copy by USB / Drive only |
 
@@ -76,3 +77,18 @@ __mesaSetup({hands:[['2-5'],['6-6','1-1'],['4-4','0-1'],['0-0','1-4']], chain:[[
 ```
 
 `chain` entries are `[tile, leftEnd, rightEnd, seat]`. Seat 0 is you, 2 is your partner. Vibration only fires on phones.
+
+## The shop (`/tienda/`)
+
+`tienda/index.html` is the merch page. The merch itself is made, sold and shipped by **Printify** (print-on-demand, its free
+Pop-Up Store); this site only describes it and links to it. Printify's catalog has t-shirts, hats, shot glasses, glasses and
+Bluetooth speakers; custom domino sets and domino tables are not on Printify, so the page marks them "Más adelante".
+
+- **Opening the store:** in Printify, Sales channels → Pop-Up Store, copy the store's link and put it in `STORE_URL` near the
+  bottom of `tienda/index.html`. With it empty, the button says "Avísame cuando abra" and leads to the email form
+  (it goes to the same Formspree inbox as the home page, subject "Avísame - Tienda Only Dominos"); once it is set, the button
+  says "Ir a la tienda" and the form disappears.
+- Payments, addresses and shipping happen on Printify, never on this site; the privacy page's "La tienda" section says so.
+  Keep it true if the shop ever moves (for example to Shopify).
+- The game itself stays free with no purchases; don't link the shop from inside the game without updating the Play Store
+  declarations first.

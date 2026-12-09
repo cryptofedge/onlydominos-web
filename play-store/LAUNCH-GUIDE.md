@@ -20,7 +20,7 @@ a new Android upload is only needed if the wrapper itself changes.
 | Privacy policy URL | https://lamesadeldomino.com/privacy.html |
 | Play icon 512×512 (the logo's double-six tile; the store shows the name next to it) | `assets/playstore/icon-512.png` |
 | Feature graphic 1024×500 (Only Dominos logo) | `assets/playstore/feature-graphic.png` |
-| 4 screenshots, 1920×1080 (the app runs in landscape) | `assets/playstore/screenshot-1-mesa.jpg`, `-2-inicio.jpg`, `-3-victoria.jpg`, `-4-registro.jpg` (real captures of the sky-blue game, 2026-12-06) |
+| 4 screenshots, 1920×1080 (the app runs in landscape) | `assets/playstore/screenshot-1-mesa.jpg`, `-2-inicio.jpg`, `-3-victoria.jpg`, `-4-registro.jpg` (real captures of the game with the wooden table, 2026-12-09) |
 
 Checked on 2026-10-16 in the live game: guest entry works, the profile is saved only on the device,
 there are no ads and no purchases, and the online-tables screen says *"Las mesas en línea no están disponibles en esta copia
@@ -121,11 +121,38 @@ English listing (optional, add as a translation):
   can't create an account.
 - **Government, financial, health, news apps:** No.
 
-## If online tables are switched on later
+## Online tables (on at onlydominos.com since 2026-12-08)
 
-Online tables with text and voice chat are built into the game but turned off in this copy. Turning them on changes several
-answers above: *Users interact* becomes **Yes**, the app needs a way to **mute/report/block** players, Data safety must list chat
-messages and voice audio, and `privacy.html` must stop saying nothing leaves the device. Update all of these before that release.
+Private online tables are **on at https://onlydominos.com/play/**: the room server (Cloudflare Worker `onlydominos-rooms`, source in
+the private repo's `rooms-server/`) went live on 2026-12-08. Tables are private only: you open one and share its code or link; there
+are no public tables with strangers. Empty seats are played by the computer. **The current Play app (version 3) opens
+lamesadeldomino.com, which keeps the build with online tables off**, so the answers above stay true for it. **Version 4, which
+opens onlydominos.com, turns online tables on for app players**, so update the answers below in the same release as version 4.
+Their table chat is built to keep things friendly:
+
+- **No voice.** Voice chat is switched off (`VOICE_ENABLED = false` in `game-web/src/chat-guard.ts`); players use quick phrases and
+  typed messages only.
+- **Word filter** (Spanish, Dominican slang and English): insults, slurs, sexual words and threats are covered with •••, and so
+  are links, e-mails, @handles, phone numbers and "add me on WhatsApp/Instagram" names. It runs on the sender's phone **and again
+  on every receiver's**, so a modified copy of the game can't get around it. Rude nicknames show as "Jugador".
+- **Slow mode:** one message every 3 seconds; anyone who floods the table (more than 5 messages in 10 seconds) is cut short.
+- **Mute** (this table), **Block** (every table, saved on the player's device) and **Report** for each player, plus a switch to turn
+  the chat off completely. A blocked player at your table brings up a notice offering to leave.
+- **Reports** go to the site's Formspree form (the same inbox as the early-access list) with the reported player's name and room
+  id, the reason, the table code, the time, the reporter's nickname and **that table's last 20 chat lines** (with the real words,
+  so the report can be judged). Reporting also blocks the player.
+
+With version 4, update all of these:
+- *Users interact / chat:* **Yes** (text only, private tables with people who have the code, with the filter, mute, block and
+  report described above).
+- **Data safety:** list *Messages → other in-app messages* (chat lines and nicknames are sent to the other players at the table
+  through the room server, and a report sends the last 20 lines to us by Formspree). No voice audio is collected.
+- **`privacy.html`:** done on 2026-12-08 (section "Mesas en línea con amigos"); the Play listing's privacy URL should become
+  https://onlydominos.com/privacy.html with version 4.
+- **Store listing:** version 4 may mention private online tables with friends (the line above about not adding online play is
+  only for version 3).
+- **Target audience / content rating:** user-to-user chat with strangers usually means the 13+ answers need a second look; keep
+  **18 and over** if in doubt.
 
 ## Renaming the app (La Mesa del Dominó → Only Dominos)
 
