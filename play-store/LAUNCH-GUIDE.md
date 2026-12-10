@@ -74,7 +74,7 @@ Only Dominos — donde se demuestra quién sabe jugar.
 Dominó dominicano auténtico, por parejas, en una mesa de madera como la ves desde tu silla, con fichas negras grandes y claras.
 
 REGLAS DE PATIO
-• El doble seis abre cada mano
+• El doble seis abre la primera mano; después sale la pareja ganadora
 • Bonos: pase corrido (25), me acuesto (50) y capicúa (25)
 • Tranque: gana la pareja con menos puntos
 • La línea de fichas se acerca sola para que siempre veas cada punto
