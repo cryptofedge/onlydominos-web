@@ -6,7 +6,7 @@
 <title>Only Dominos · Dominó dominicano por parejas</title>
 <meta name="description" content="Only Dominos: dominó dominicano por parejas con reglas de patio. Tú y tu compañera contra dos rivales; la primera pareja en llegar a 200 gana. Gratis, sin apuestas y sin anuncios.">
 <link rel="canonical" href="https://onlydominos.com/">
-<meta name="theme-color" content="#16679f">
+<meta name="theme-color" content="#03371a">
 
 <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
 <link rel="shortcut icon" href="assets/favicon.png">
@@ -32,20 +32,20 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-  /* Same colours as the game: sky-blue floor, wooden table, white cards, one blue accent. */
+  /* Same colours as the game: dark green floor, wooden table, cream cards, one deep green accent. */
   :root{
-    --floor:#6bbbe8; --ink:#1c2b38; --muted:#5b6e7d; --body:#34495a;
-    --accent:#1f86cf; --accent-dark:#16679f; --hover:#2f95dc; --accent-text:#146aa6;
-    --soft:#e6f3fb; --line:#d6e8f3; --rim:#14527f;
+    --floor:#062816; --ink:#1d2a21; --muted:#5f6b5e; --body:#33413a;
+    --accent:#0f5234; --accent-dark:#03371a; --hover:#17663f; --accent-text:#0f5234;
+    --soft:#ece8d8; --line:#e6e1cd; --rim:#022b16;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font:16px/1.6 Inter,Arial,sans-serif;color:var(--body);background:#fff;-webkit-font-smoothing:antialiased}
+  body{font:16px/1.6 Inter,Arial,sans-serif;color:var(--body);background:#fbfaf4;-webkit-font-smoothing:antialiased}
   img{display:block;max-width:100%;height:auto}
   a{color:var(--accent-text)}
   h1,h2,h3{color:var(--ink);line-height:1.2}
   .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  .logo{filter:drop-shadow(0 2px 1px rgba(8,38,66,.7)) drop-shadow(0 0 8px rgba(8,38,66,.55)) drop-shadow(0 0 22px rgba(8,38,66,.3))}
+  .logo{filter:drop-shadow(0 2px 1px rgba(2,30,16,.7)) drop-shadow(0 0 8px rgba(2,30,16,.55)) drop-shadow(0 0 22px rgba(2,30,16,.3))}
 
   .btn{display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 26px;border-radius:14px;border:0;
     font:700 17px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background-color .15s,transform .15s}
@@ -63,22 +63,22 @@
   .nav-links{display:flex;align-items:center;gap:26px}
   .nav-links a{color:#fff;text-decoration:none;font-weight:600;font-size:15px}
   .nav-links a:hover{text-decoration:underline;text-underline-offset:4px}
-  .nav-links .btn{height:42px;padding:0 18px;font-size:15px;background:#fff;color:var(--accent-dark);box-shadow:none}
+  .nav-links .btn{height:42px;padding:0 18px;font-size:15px;background:#f8f6eb;color:var(--accent-dark);box-shadow:none}
   .nav-links .btn:hover{background:var(--soft);text-decoration:none}
   @media (max-width:720px){.nav-links a:not(.btn){display:none}}
 
   /* Hero: the game's own home screen — the floor, the wooden table, the logo, one white card. */
   .hero{background:var(--floor) url('assets/floor.webp') center/cover;padding:44px 0 34px}
   .table{position:relative;max-width:1060px;margin:0 auto;padding:40px 24px 48px;border-radius:18px;
-    background:#2b88c8 url('assets/table.webp') center/100% 100%;box-shadow:22px 26px 0 rgba(12,56,92,.28);text-align:center}
+    background:#8a4a1e url('assets/table.webp') center/100% 100%;box-shadow:22px 26px 0 rgba(1,20,10,.28);text-align:center}
   .table .logo{width:min(400px,78%);margin:0 auto 22px}
-  .card{background:#fff;border-radius:18px;box-shadow:0 2px 0 rgba(0,0,0,.08),0 10px 28px rgba(0,0,0,.2)}
+  .card{background:#f8f6eb;border-radius:18px;box-shadow:0 2px 0 rgba(0,0,0,.08),0 10px 28px rgba(0,0,0,.2)}
   .hero .card{max-width:540px;margin:0 auto;padding:28px 30px 24px}
   .hero h1{font-size:clamp(26px,4vw,34px);font-weight:800}
   .hero .card p{margin:10px 0 22px;color:var(--muted);font-size:17px}
   .hero .actions{display:flex;flex-direction:column;gap:10px}
   .hero .actions .btn{width:100%}
-  .hero .fine{margin-top:26px;text-align:center;color:#fff;font-weight:500;font-size:15px;text-shadow:0 1px 3px rgba(10,45,75,.6)}
+  .hero .fine{margin-top:26px;text-align:center;color:#fff;font-weight:500;font-size:15px;text-shadow:0 1px 3px rgba(2,26,14,.6)}
   .loose{position:absolute;width:62px;filter:drop-shadow(0 4px 2px rgba(0,0,0,.3));pointer-events:none}
   .loose.a{left:6%;top:12%;transform:rotate(-22deg)}
   .loose.b{right:7%;top:16%;transform:rotate(16deg)}
@@ -90,14 +90,14 @@
   .head{max-width:640px;margin-bottom:32px}
   .head h2{font-size:clamp(26px,3.4vw,34px);font-weight:800}
   .head p{margin-top:10px;font-size:17px;color:var(--muted)}
-  .shot{border-radius:14px;border:1px solid var(--line);box-shadow:0 12px 32px rgba(12,56,92,.16);overflow:hidden;background:var(--soft)}
+  .shot{border-radius:14px;border:1px solid var(--line);box-shadow:0 12px 32px rgba(1,20,10,.16);overflow:hidden;background:var(--soft)}
   figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
 
   /* How to play */
   .rules{background:var(--soft)}
   .rules-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:start}
   .rules ol{list-style:none;display:grid;gap:14px;counter-reset:n}
-  .rules li{counter-increment:n;background:#fff;border-radius:14px;padding:18px 20px 18px 64px;position:relative}
+  .rules li{counter-increment:n;background:#fbfaf4;border-radius:14px;padding:18px 20px 18px 64px;position:relative}
   .rules li::before{content:counter(n);position:absolute;left:18px;top:17px;width:30px;height:30px;border-radius:50%;
     background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center;font-size:15px}
   .rules li h3{font-size:17px}
@@ -132,7 +132,7 @@
   .join-grid .card > p{margin:8px 0 18px;color:var(--muted)}
   .early-form{display:grid;gap:10px}
   .early-form label{font-size:13px;font-weight:600;color:var(--muted)}
-  .early-form input{height:50px;padding:0 14px;border:2px solid #c9e1f0;border-radius:12px;font:500 16px Inter,sans-serif;color:var(--ink)}
+  .early-form input{height:50px;padding:0 14px;border:2px solid #ddd7c0;border-radius:12px;font:500 16px Inter,sans-serif;color:var(--ink)}
   .early-form input:focus{outline:none;border-color:var(--accent)}
   .early-form .btn{margin-top:6px}
   .early-status{margin-top:12px;font-size:15px}
@@ -148,7 +148,7 @@
   .join{background:var(--floor) url('assets/floor.webp') center/cover}
   @media (max-width:860px){.join-grid{grid-template-columns:1fr}}
 
-  footer{background:var(--rim);color:#d7ecfa;text-align:center;padding:44px 0 36px}
+  footer{background:var(--rim);color:#e9e4d2;text-align:center;padding:44px 0 36px}
   footer .logo{width:220px;margin:0 auto 16px}
   footer .powered{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px;color:#fff}
   footer .legal{margin:12px auto 0;max-width:560px;font-size:13px}

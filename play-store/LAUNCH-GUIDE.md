@@ -20,7 +20,7 @@ a new Android upload is only needed if the wrapper itself changes.
 | Privacy policy URL | https://lamesadeldomino.com/privacy.html |
 | Play icon 512×512 (the logo's double-six tile; the store shows the name next to it) | `assets/playstore/icon-512.png` |
 | Feature graphic 1024×500 (Only Dominos logo) | `assets/playstore/feature-graphic.png` |
-| 4 screenshots, 1920×1080 (the app runs in landscape) | `assets/playstore/screenshot-1-mesa.jpg`, `-2-inicio.jpg`, `-3-victoria.jpg`, `-4-registro.jpg` (real captures of the game with the wooden table, 2026-12-09) |
+| 4 screenshots, 1920×1080 (the app runs in landscape) | `assets/playstore/screenshot-1-mesa.jpg`, `-2-inicio.jpg`, `-3-victoria.jpg`, `-4-registro.jpg` (real captures of the green and cream game, 2026-12-10) |
 
 Checked on 2026-10-16 in the live game: guest entry works, the profile is saved only on the device,
 there are no ads and no purchases, and the online-tables screen says *"Las mesas en línea no están disponibles en esta copia
