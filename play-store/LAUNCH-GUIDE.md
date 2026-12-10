@@ -74,6 +74,7 @@ Only Dominos — donde se demuestra quién sabe jugar.
 Dominó por parejas, en una mesa de madera como la ves desde tu silla, con fichas negras grandes y claras. Tú eliges las reglas.
 
 TUS REGLAS
+• Por parejas, o todos contra todos: cada quien juega por su cuenta contra la computadora
 • Modo Latino, con bonos: pase corrido (25), me acuesto (50) y capicúa (25)
 • Modo Clásico: solo cuentan los puntos
 • Tranque por pareja o individual
