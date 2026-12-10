@@ -1,7 +1,7 @@
 {
   "name": "Only Dominos",
   "short_name": "Only Dominos",
-  "description": "Dominó dominicano auténtico en parejas 2v2, con reglas de patio. Donde se demuestra quién sabe jugar.",
+  "description": "Dominó por parejas 2v2 con tus reglas: Latino o Clásico. Donde se demuestra quién sabe jugar.",
   "start_url": "/play/",
   "id": "/play/",
   "scope": "/play/",

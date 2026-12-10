@@ -65,20 +65,22 @@ Java needs `JAVA_TOOL_OPTIONS=-Djavax.net.ssl.trustStoreType=Windows-ROOT` to do
 **App name (≤30):** Only Dominos
 
 **Short description (≤80):**
-Dominó dominicano por parejas, con reglas de patio. Sin apuestas ni anuncios.
+Dominó por parejas con tus reglas: Latino o Clásico. Sin apuestas ni anuncios.
 
 **Full description (≤4000):**
 ```
 Only Dominos — donde se demuestra quién sabe jugar.
 
-Dominó dominicano auténtico, por parejas, en una mesa de madera como la ves desde tu silla, con fichas negras grandes y claras.
+Dominó por parejas, en una mesa de madera como la ves desde tu silla, con fichas negras grandes y claras. Tú eliges las reglas.
 
-REGLAS DE PATIO
+TUS REGLAS
+• Modo Latino, con bonos: pase corrido (25), me acuesto (50) y capicúa (25)
+• Modo Clásico: solo cuentan los puntos
+• Tranque por pareja o individual
+• Juega a 100, 150 o 200 puntos
 • El doble seis abre la primera mano; después sale la pareja ganadora
-• Bonos: pase corrido (25), me acuesto (50) y capicúa (25)
-• Tranque: gana la pareja con menos puntos
 • La línea de fichas se acerca sola para que siempre veas cada punto
-• La primera pareja en llegar a 200 puntos gana
+• La primera pareja en llegar a la meta gana
 
 JUEGA EN PAREJA
 • Tú y tu compañera contra dos rivales de la computadora
@@ -98,7 +100,7 @@ Powered by Mela Group & Eclat Universe · © 2026 Only Dominos
 ```
 
 English listing (optional, add as a translation):
-- Short: `Dominican partnership dominoes with real patio rules. No wagers, no ads.`
+- Short: `Partnership dominoes with your rules: Latin or Classic. No wagers, no ads.`
 - Full: translate the above, keeping the same facts. Don't add online play, tournaments or spectator mode — they aren't in this copy of the game, and Google checks listings against the app.
 
 **Category:** Games → Board · **Tags:** dominoes, board game, card & board
@@ -132,7 +134,7 @@ Their table chat is built to keep things friendly:
 
 - **No voice.** Voice chat is switched off (`VOICE_ENABLED = false` in `game-web/src/chat-guard.ts`); players use quick phrases and
   typed messages only.
-- **Word filter** (Spanish, Dominican slang and English): insults, slurs, sexual words and threats are covered with •••, and so
+- **Word filter** (Spanish, Latin American slang and English): insults, slurs, sexual words and threats are covered with •••, and so
   are links, e-mails, @handles, phone numbers and "add me on WhatsApp/Instagram" names. It runs on the sender's phone **and again
   on every receiver's**, so a modified copy of the game can't get around it. Rude nicknames show as "Jugador".
 - **Slow mode:** one message every 3 seconds; anyone who floods the table (more than 5 messages in 10 seconds) is cut short.
