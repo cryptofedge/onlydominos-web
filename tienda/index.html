@@ -27,97 +27,34 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
 <style>
-  /* Same colours as the home page and the game. */
-  :root{
-    --floor:#062816; --ink:#1d2a21; --muted:#5f6b5e; --body:#33413a;
-    --accent:#0f5234; --accent-dark:#03371a; --hover:#17663f; --accent-text:#0f5234;
-    --soft:#ece8d8; --line:#e6e1cd; --rim:#022b16;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font:16px/1.6 Inter,Arial,sans-serif;color:var(--body);background:#fbfaf4;-webkit-font-smoothing:antialiased}
-  img{display:block;max-width:100%;height:auto}
-  a{color:var(--accent-text)}
-  h1,h2,h3{color:var(--ink);line-height:1.2}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-  .logo{filter:drop-shadow(0 2px 1px rgba(2,30,16,.7)) drop-shadow(0 0 8px rgba(2,30,16,.55)) drop-shadow(0 0 22px rgba(2,30,16,.3))}
+  /* Shop page */
+  .hero{padding:80px 0 96px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+  .hero .lede{margin:22px 0 34px}
+  .hero .fine{margin-top:18px;font-size:15px;color:var(--dim)}
+  .hero .tiles{position:relative;height:360px}
+  .hero .tiles img{position:absolute;width:150px;filter:drop-shadow(14px 18px 0 rgba(0,0,0,.35))}
+  .hero .tiles .a{left:16%;top:0;transform:rotate(-16deg)}
+  .hero .tiles .b{right:10%;top:40px;transform:rotate(22deg)}
+  .hero .tiles .c{left:38%;top:170px;transform:rotate(74deg)}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero .tiles{display:none}}
 
-  .btn{display:inline-flex;align-items:center;justify-content:center;height:54px;padding:0 26px;border-radius:14px;border:0;
-    font:700 17px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background-color .15s,transform .15s}
-  .btn:active{transform:translateY(1px)}
-  .btn-play{background:var(--accent);color:#fff;box-shadow:0 3px 0 var(--accent-dark)}
-  .btn-play:hover{background:var(--hover)}
-  .btn-soft{background:var(--soft);color:var(--ink);font-weight:600}
-  a:focus-visible,.btn:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px var(--accent)}
+  .products{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+  .product{display:flex;gap:18px;align-items:flex-start;padding:26px 24px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+  .product svg{flex:none;width:52px;height:52px;color:var(--mint)}
+  .product svg .cut{fill:var(--deep)}
+  .product span{display:block;margin-top:6px;font-size:16px;color:var(--dim)}
+  .product .later{display:inline-block;margin-top:10px;padding:3px 10px;border:1px solid var(--rule);font:700 13px var(--display);
+    letter-spacing:.14em;text-transform:uppercase;font-style:normal;color:var(--mint)}
 
-  header{position:sticky;top:0;z-index:10;background:var(--accent-dark)}
-  .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
-  .nav .logo{height:52px;width:auto}
-  .nav-links{display:flex;align-items:center;gap:26px}
-  .nav-links a{color:#fff;text-decoration:none;font-weight:600;font-size:15px}
-  .nav-links a:hover{text-decoration:underline;text-underline-offset:4px}
-  .nav-links a[aria-current="page"]{text-decoration:underline;text-underline-offset:4px}
-  .nav-links .btn{height:42px;padding:0 18px;font-size:15px;background:#f8f6eb;color:var(--accent-dark);box-shadow:none}
-  .nav-links .btn:hover{background:var(--soft);text-decoration:none}
-  @media (max-width:720px){.nav-links a:not(.btn):not([aria-current]){display:none}}
+  .how .strip{list-style:none;margin-bottom:28px}
+  .how .strip > *{padding-bottom:28px}
+  .how .note{max-width:780px;font-size:16px;color:var(--dim)}
 
-  .hero{background:var(--floor) url('../assets/floor.webp') center/cover;padding:44px 0 40px}
-  .table{position:relative;max-width:1060px;margin:0 auto;padding:36px 24px 44px;border-radius:18px;
-    background:#8a4a1e url('../assets/table.webp') center/100% 100%;box-shadow:22px 26px 0 rgba(1,20,10,.28);text-align:center}
-  .table .logo{width:min(320px,70%);margin:0 auto 20px}
-  .card{background:#f8f6eb;border-radius:18px;box-shadow:0 2px 0 rgba(0,0,0,.08),0 10px 28px rgba(0,0,0,.2)}
-  .hero .card{max-width:540px;margin:0 auto;padding:28px 30px 24px}
-  .hero h1{font-size:clamp(26px,4vw,34px);font-weight:800}
-  .hero .card p{margin:10px 0 22px;color:var(--muted);font-size:17px}
-  .hero .btn{width:100%}
-  .hero .fine{margin-top:12px;font-size:14px;color:var(--muted)}
-
-  section{padding:64px 0}
-  .head{max-width:640px;margin-bottom:28px}
-  .head h2{font-size:clamp(26px,3.4vw,34px);font-weight:800}
-  .head p{margin-top:10px;font-size:17px;color:var(--muted)}
-
-  /* Products */
-  .products{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
-  .product{display:flex;gap:16px;align-items:center;padding:18px;border-radius:16px;background:var(--soft)}
-  .product svg{flex:none;width:64px;height:64px;padding:10px;border-radius:14px;background:#fbfaf4;color:var(--accent)}
-  .product b{display:block;color:var(--ink);font-size:17px}
-  .product span{display:block;font-size:14px;color:var(--muted)}
-  .product .later{display:inline-block;margin-top:6px;padding:2px 9px;border-radius:999px;background:#fbfaf4;font-size:12px;font-weight:700;color:var(--muted)}
-
-  /* How it works */
-  .how{background:var(--soft)}
-  .steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:n}
-  .steps li{counter-increment:n;background:#fbfaf4;border-radius:14px;padding:18px 20px 18px 64px;position:relative}
-  .steps li::before{content:counter(n);position:absolute;left:18px;top:17px;width:30px;height:30px;border-radius:50%;
-    background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center;font-size:15px}
-  .steps h3{font-size:17px}
-  .steps p{margin-top:4px;font-size:15px}
-  .how .note{margin-top:22px;font-size:15px;max-width:760px}
-  @media (max-width:860px){.steps{grid-template-columns:1fr}}
-
-  /* Notify me (only while the store is not open yet) */
-  .notify{background:var(--floor) url('../assets/floor.webp') center/cover}
-  .notify .card{max-width:540px;margin:0 auto;padding:28px}
-  .notify h2{font-size:26px;font-weight:800}
-  .notify .card > p{margin:8px 0 18px;color:var(--muted)}
-  .notify-form{display:grid;gap:10px}
-  .notify-form label{font-size:13px;font-weight:600;color:var(--muted)}
-  .notify-form input{height:50px;padding:0 14px;border:2px solid #ddd7c0;border-radius:12px;font:500 16px Inter,sans-serif;color:var(--ink)}
-  .notify-form input:focus{outline:none;border-color:var(--accent)}
-  .notify-form .btn{margin-top:6px}
-  .notify-status{margin-top:12px;font-size:15px}
-  .notify-status-ok{color:var(--accent-text);font-weight:600}
-  .notify-status-error{color:#b3261e}
-
-  footer{background:var(--rim);color:#e9e4d2;text-align:center;padding:44px 0 36px}
-  footer .logo{width:220px;margin:0 auto 16px}
-  footer .powered{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px;color:#fff}
-  footer .legal{margin:12px auto 0;max-width:560px;font-size:13px}
-  footer a{color:#fff}
-  @media (prefers-reduced-motion:reduce){.btn{transition:none}}
+  .notify .panel{max-width:560px;margin:0 auto}
 </style>
 </head>
 <body>
@@ -129,93 +66,96 @@
       <a href="../#como-se-juega">Cómo se juega</a>
       <a href="../#descargar">Descargar</a>
       <a href="./" aria-current="page">Tienda</a>
-      <a class="btn" href="../demo/">Jugar</a>
+      <a class="btn btn-cream" href="../demo/">Jugar</a>
     </div>
   </nav>
 </header>
 
 <main>
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap">
-      <div class="table">
-        <img class="logo" src="../assets/logo.png" alt="Only Dominos" width="1200" height="578">
-        <div class="card">
-          <h1 id="hero-title">La tienda de Only Dominos</h1>
-          <p>Camisetas, gorras, vasos y más con el logo del doble seis. Se hacen cuando los pides y te llegan a tu casa.</p>
-          <a class="btn btn-play" data-tienda href="#avisame">Avísame cuando abra</a>
-          <p class="fine">El juego sigue siendo gratis y sin compras: la tienda es aparte.</p>
-        </div>
+  <section class="hero floor" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Camisetas · gorras · vasos</span>
+        <h1 id="hero-title">La tienda de <span>Only Dominos.</span></h1>
+        <p class="lede">Camisetas, gorras, vasos y más con el logo de Only Dominos. Se hacen cuando los pides y te llegan a tu casa.</p>
+        <a class="btn btn-cream" data-tienda href="#avisame">Avísame cuando abra</a>
+        <p class="fine">El juego sigue siendo gratis y sin compras: la tienda es aparte.</p>
+      </div>
+      <div class="tiles" aria-hidden="true">
+        <img class="a" src="../assets/tiles/6-6.png" alt="">
+        <img class="b" src="../assets/tiles/3-5.png" alt="">
+        <img class="c" src="../assets/tiles/1-4.png" alt="">
       </div>
     </div>
   </section>
 
-  <section aria-labelledby="products-title">
+  <section class="flat" aria-labelledby="products-title">
     <div class="wrap">
-      <div class="head">
-        <h2 id="products-title">Lo que vas a encontrar</h2>
-        <p>Todo con el logo de Only Dominos.</p>
+      <div class="section-head">
+        <h2 id="products-title">Lo que vas a <span>encontrar</span></h2>
+        <p class="lede">Todo con el logo de Only Dominos.</p>
       </div>
       <ul class="products">
         <li class="product">
           <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M22 9 11 13 3 26l10 6 4-6v31h30V26l4 6 10-6-8-13-11-4c-2 5-6 8-10 8s-8-3-10-8Z"/></svg>
-          <div><b>Camisetas</b><span>Para la mesa del patio y para la calle.</span></div>
+          <div><h3>Camisetas</h3><span>Para la mesa del patio y para la calle.</span></div>
         </li>
         <li class="product">
           <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M20 38c0-14 8-22 19-22s18 8 18 22Z"/><circle fill="currentColor" cx="39" cy="14.5" r="3"/><path fill="currentColor" d="M3 42c6-4 12-5 19-5h35v7H9c-4 0-6-1-6-2Z"/></svg>
-          <div><b>Gorras</b><span>Con el doble seis al frente.</span></div>
+          <div><h3>Gorras</h3><span>Con el doble seis al frente.</span></div>
         </li>
         <li class="product">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M17 14h30l-4 40H21Z"/><path fill="#fff" opacity=".55" d="M20.4 27h23.2l-2.5 23H22.9Z"/></svg>
-          <div><b>Vasitos de shot</b><span>Para brindar por el capicúa.</span></div>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M17 14h30l-4 40H21Z"/><path class="cut" opacity=".45" d="M20.4 27h23.2l-2.5 23H22.9Z"/></svg>
+          <div><h3>Vasitos de shot</h3><span>Para brindar por el capicúa.</span></div>
         </li>
         <li class="product">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M15 6h34l-5 52H20Z"/><path fill="#fff" opacity=".55" d="M18.6 22h26.8l-3.6 32H22.2Z"/></svg>
-          <div><b>Vasos</b><span>Para lo que se tome en la partida.</span></div>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="currentColor" d="M15 6h34l-5 52H20Z"/><path class="cut" opacity=".45" d="M18.6 22h26.8l-3.6 32H22.2Z"/></svg>
+          <div><h3>Vasos</h3><span>Para lo que se tome en la partida.</span></div>
         </li>
         <li class="product">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><rect fill="currentColor" x="6" y="17" width="52" height="30" rx="13"/><circle fill="#fff" cx="22" cy="32" r="8"/><circle fill="#fff" cx="42" cy="32" r="8"/><circle fill="currentColor" cx="22" cy="32" r="3.5"/><circle fill="currentColor" cx="42" cy="32" r="3.5"/></svg>
-          <div><b>Bocinas</b><span>Que no falte la música en la mesa.</span></div>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect fill="currentColor" x="6" y="17" width="52" height="30" rx="13"/><circle class="cut" cx="22" cy="32" r="8"/><circle class="cut" cx="42" cy="32" r="8"/><circle fill="currentColor" cx="22" cy="32" r="3.5"/><circle fill="currentColor" cx="42" cy="32" r="3.5"/></svg>
+          <div><h3>Bocinas</h3><span>Que no falte la música en la mesa.</span></div>
         </li>
         <li class="product">
-          <svg viewBox="0 0 64 64" aria-hidden="true"><rect fill="currentColor" x="19" y="5" width="26" height="54" rx="6"/><rect fill="#fff" x="23" y="31" width="18" height="2" rx="1"/><g fill="#fff"><circle cx="26" cy="13" r="2.6"/><circle cx="38" cy="24" r="2.6"/><circle cx="26" cy="41" r="2.6"/><circle cx="38" cy="41" r="2.6"/><circle cx="26" cy="51" r="2.6"/><circle cx="38" cy="51" r="2.6"/></g></svg>
-          <div><b>Fichas personalizadas</b><span>Tu juego de dominó con tu nombre.</span><em class="later">Más adelante</em></div>
+          <svg viewBox="0 0 64 64" aria-hidden="true"><rect fill="currentColor" x="19" y="5" width="26" height="54" rx="6"/><rect class="cut" x="23" y="31" width="18" height="2" rx="1"/><g class="cut"><circle cx="26" cy="13" r="2.6"/><circle cx="38" cy="24" r="2.6"/><circle cx="26" cy="41" r="2.6"/><circle cx="38" cy="41" r="2.6"/><circle cx="26" cy="51" r="2.6"/><circle cx="38" cy="51" r="2.6"/></g></svg>
+          <div><h3>Fichas personalizadas</h3><span>Tu juego de dominó con tu nombre.</span><em class="later">Más adelante</em></div>
         </li>
         <li class="product">
           <svg viewBox="0 0 64 64" aria-hidden="true"><rect fill="currentColor" x="3" y="18" width="58" height="9" rx="3"/><rect fill="currentColor" x="9" y="27" width="6" height="29" rx="2"/><rect fill="currentColor" x="49" y="27" width="6" height="29" rx="2"/><rect fill="currentColor" x="15" y="36" width="34" height="4" rx="2"/><rect fill="currentColor" x="20" y="11" width="11" height="6" rx="1.5"/><rect fill="currentColor" x="34" y="11" width="11" height="6" rx="1.5"/></svg>
-          <div><b>Mesas de dominó</b><span>La mesa del patio, con el logo.</span><em class="later">Más adelante</em></div>
+          <div><h3>Mesas de dominó</h3><span>La mesa del patio, con el logo.</span><em class="later">Más adelante</em></div>
         </li>
       </ul>
     </div>
   </section>
 
-  <section class="how" aria-labelledby="how-title">
+  <section class="how floor" aria-labelledby="how-title">
     <div class="wrap">
-      <div class="head">
-        <h2 id="how-title">Cómo funciona</h2>
+      <div class="section-head">
+        <h2 id="how-title">Cómo <span>funciona</span></h2>
       </div>
-      <ol class="steps">
-        <li><h3>Eliges</h3><p>Escoges lo que quieres, la talla y el color.</p></li>
-        <li><h3>Se hace para ti</h3><p>No hay almacén: cada pedido se imprime cuando lo haces.</p></li>
-        <li><h3>Te llega a casa</h3><p>Te escriben por correo cuando sale y cuando va de camino.</p></li>
+      <ol class="strip">
+        <li><b>01</b><h3>Eliges</h3><p>Escoges lo que quieres, la talla y el color.</p></li>
+        <li><b>02</b><h3>Se hace para ti</h3><p>No hay almacén: cada pedido se imprime cuando lo haces.</p></li>
+        <li><b>03</b><h3>Te llega a casa</h3><p>Te escriben por correo cuando sale y cuando va de camino.</p></li>
       </ol>
       <p class="note">La tienda funciona con Printify, la imprenta que hace y envía cada pedido. El pago se hace en la tienda de Printify:
         nosotros nunca vemos tu tarjeta. Más detalles en la <a href="../privacy.html#tienda">política de privacidad</a>.</p>
     </div>
   </section>
 
-  <section class="notify" id="avisame" aria-labelledby="notify-title">
+  <section class="notify flat" id="avisame" aria-labelledby="notify-title">
     <div class="wrap">
-      <div class="card">
+      <div class="panel">
         <h2 id="notify-title">Avísame cuando abra</h2>
         <p>Deja tu correo y te escribimos el día que abra la tienda.</p>
-        <form class="notify-form" id="notify-form" action="https://formspree.io/f/moevwgel" method="POST">
+        <form class="form" id="notify-form" action="https://formspree.io/f/moevwgel" method="POST">
           <input type="hidden" name="_subject" value="Avísame - Tienda Only Dominos">
           <input type="hidden" name="lista" value="tienda">
           <label for="notify-email">Correo electrónico</label>
           <input id="notify-email" type="email" name="email" autocomplete="email" required>
-          <button type="submit" class="btn btn-play notify-submit">Avísame</button>
+          <button type="submit" class="btn btn-green notify-submit">Avísame</button>
         </form>
-        <p class="notify-status" id="notify-status" role="status" aria-live="polite"></p>
+        <p class="status" id="notify-status" role="status" aria-live="polite"></p>
       </div>
     </div>
   </section>
@@ -257,11 +197,11 @@
         if (!res.ok) throw new Error('bad response');
         form.style.display = 'none';
         status.textContent = '¡Listo! Te avisamos por correo cuando abra la tienda.';
-        status.className = 'notify-status notify-status-ok';
+        status.className = 'status status-ok';
       })
       .catch(function(){
         status.textContent = 'Algo salió mal. Intenta de nuevo en un momento.';
-        status.className = 'notify-status notify-status-error';
+        status.className = 'status status-error';
         btn.disabled = false;
         btn.textContent = 'Avísame';
       });

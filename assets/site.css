@@ -1,0 +1,93 @@
+/* Only Dominos site, "El juego primero" look (2026-12-10).
+   The game's dark green floor and cream, bold condensed headings, square buttons,
+   and one pale green highlight taken from the table rim's catch-light. Every page uses this file. */
+:root{
+  --floor:#062816; --deep:#041d10; --night:#021a0f;
+  --cream:#f3eee1; --panel:#f8f6eb; --panel-2:#ece8d8;
+  --text:rgba(243,238,225,.8); --dim:rgba(243,238,225,.6); --rule:rgba(243,238,225,.16);
+  --mint:#8fc1a6;
+  --green:#0f5234; --green-hover:#17663f; --green-dark:#03371a; --ink:#1d2a21; --muted:#5f6b5e;
+  --display:'Barlow Condensed','Arial Narrow',Impact,sans-serif;
+  --sans:Barlow,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 var(--sans);color:var(--text);background:var(--deep);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--cream);text-underline-offset:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+a:focus-visible,button:focus-visible,input:focus-visible,.btn:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+
+/* Type */
+.display,h1,h2{font-family:var(--display);font-weight:800;text-transform:uppercase;color:var(--cream);letter-spacing:.005em}
+h1{font-size:clamp(54px,9vw,108px);line-height:.9}
+h2{font-size:clamp(40px,5.4vw,66px);line-height:.95}
+h1 span,h2 span{color:var(--mint)}
+h3{font:700 22px/1.15 var(--display);text-transform:uppercase;letter-spacing:.05em;color:var(--cream)}
+.eyebrow{display:block;margin-bottom:14px;font:700 15px var(--display);letter-spacing:.22em;text-transform:uppercase;color:var(--mint)}
+.lede{font-size:19px;color:var(--text);max-width:620px}
+
+/* Buttons: square, condensed, uppercase */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:58px;padding:0 34px;border:0;border-radius:2px;
+  font:800 21px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;cursor:pointer;
+  transition:background-color .15s,color .15s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn-cream{background:var(--cream);color:var(--green-dark)}
+.btn-cream:hover{background:#fff}
+.btn-green{background:var(--green);color:var(--cream)}
+.btn-green:hover{background:var(--green-hover)}
+.btn-line{background:transparent;color:var(--dim);border:2px solid rgba(243,238,225,.28);font-size:16px;letter-spacing:.14em;cursor:default}
+
+/* Header */
+header{position:sticky;top:0;z-index:10;background:rgba(4,29,16,.94);border-bottom:1px solid var(--rule);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
+.nav .logo{height:50px;width:auto}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{font:700 16px var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--cream);text-decoration:none}
+.nav-links a:hover,.nav-links a[aria-current="page"]{color:var(--mint)}
+.nav-links .btn{height:40px;padding:0 20px;font-size:16px;color:var(--green-dark)}
+.nav-links .btn:hover{color:var(--green-dark)}
+@media (max-width:760px){.nav-links a:not(.btn):not([aria-current]){display:none}.nav-links{gap:18px}.nav .logo{height:42px}}
+
+/* Sections */
+section{padding:96px 0}
+.floor{background:var(--floor) url('floor.webp') center/cover}
+.flat{background:var(--deep)}
+.section-head{max-width:720px;margin-bottom:48px}
+.section-head .lede{margin-top:18px}
+
+/* Real screenshots */
+.shot{border-radius:10px;overflow:hidden;background:var(--night);box-shadow:0 30px 70px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+figcaption{margin-top:14px;font-size:15px;color:var(--dim)}
+
+/* Numbered strips (stats, rules, steps) */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--rule)}
+.strip > *{padding:28px 28px 8px;border-right:1px solid var(--rule)}
+.strip > *:last-child{border-right:0}
+.strip b{display:block;margin-bottom:8px;font:800 48px/1 var(--display);color:var(--mint)}
+.strip span,.strip p{display:block;margin-top:4px;font-size:16px;color:var(--dim)}
+@media (max-width:860px){.strip{grid-template-columns:1fr}.strip > *{border-right:0;border-bottom:1px solid var(--rule);padding:24px 0}}
+
+/* Cream panels (forms, the bonus card) */
+.panel{background:var(--panel);color:var(--muted);border-radius:4px;padding:34px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.panel h2{font-size:clamp(34px,4vw,44px);color:var(--green-dark)}
+.panel a:not(.btn){color:var(--green)}
+.panel > p{margin:10px 0 22px}
+.form{display:grid;gap:10px}
+.form label{font:700 14px var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.form input{height:54px;padding:0 16px;border:2px solid #ddd7c0;border-radius:2px;background:#fff;color:var(--ink);font:500 17px var(--sans)}
+.form input:focus{outline:none;border-color:var(--green)}
+.form .btn{margin-top:8px;width:100%}
+.status{margin-top:12px;font-size:16px}
+.status-ok{color:var(--green);font-weight:600}
+.status-error{color:#b3261e;font-weight:600}
+
+/* Footer */
+footer{background:var(--night);border-top:1px solid var(--rule);text-align:center;padding:56px 0 44px;color:var(--dim);font-size:14px}
+footer .logo{width:230px;margin:0 auto 20px}
+footer .powered{font:700 15px var(--display);letter-spacing:.18em;text-transform:uppercase;color:var(--cream)}
+footer .legal{margin:12px auto 0;max-width:600px}
+
+@media (max-width:640px){section{padding:72px 0}.wrap{padding:0 20px}.btn{padding:0 24px}.panel{padding:26px 22px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}

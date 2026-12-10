@@ -59,6 +59,12 @@ the app icons and the Play feature graphic from it. Large images (site header, l
 whole logo; icons (favicon, iPhone bookmark icon, app and Play Store icons) show only the logo's double-six tile,
 because the lettering can't be read that small. Don't crop or redraw the logo any other way.
 
+## The site's look
+
+Every page shares `assets/site.css`: the game's dark green floor and cream, Barlow Condensed headings in capitals,
+square buttons, and one pale green highlight (`--mint`, from the table rim). Each page keeps only its own layout in a
+short `<style>` block. Change colours and type in `site.css`, not page by page.
+
 ## Game rules (as built in October 2026)
 
 - Pase corrido **+25**: you play, the other three (partner included) pass, and you can still play. Not on a tranque.

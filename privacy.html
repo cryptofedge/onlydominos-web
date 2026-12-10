@@ -25,40 +25,36 @@
 <meta name="twitter:image" content="https://onlydominos.com/assets/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 <style>
-  /* Same colours as the game and the home page. */
-  :root{--ink:#1d2a21;--muted:#5f6b5e;--body:#33413a;--accent-dark:#03371a;--accent-text:#0f5234;--soft:#ece8d8;--line:#e6e1cd}
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font:16px/1.7 Inter,Arial,sans-serif;color:var(--body);background:#fbfaf4;-webkit-font-smoothing:antialiased}
-  a{color:var(--accent-text)}
-  header{background:var(--accent-dark)}
-  .bar{max-width:760px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-  .bar img{display:block;height:46px;width:auto;filter:drop-shadow(0 2px 1px rgba(2,30,16,.7)) drop-shadow(0 0 8px rgba(2,30,16,.55))}
-  .bar a.back{color:#fff;font-weight:600;font-size:15px;text-decoration:none;padding:10px 4px}
-  .bar a.back:hover{text-decoration:underline;text-underline-offset:3px}
-  a:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #0f5234;border-radius:4px}
-  main{max-width:760px;margin:0 auto;padding:48px 24px 88px}
-  h1{color:var(--ink);font-size:clamp(28px,5vw,38px);font-weight:800;line-height:1.2}
-  .updated{color:var(--muted);font-size:14px;margin:6px 0 32px}
-  h2{color:var(--ink);font-size:20px;font-weight:700;margin:36px 0 10px}
-  p+p,p+ul,ul+p{margin-top:12px}
-  ul{padding-left:22px}
-  li+li{margin-top:6px}
-  strong{color:var(--ink)}
-  .note{margin-top:28px;padding:16px 18px;border-radius:14px;background:var(--soft);border:1px solid var(--line)}
-  footer{border-top:1px solid var(--line);padding:22px 24px;text-align:center;color:var(--muted);font-size:14px}
+  /* Privacy page: long reading, so a narrow column and calm type. */
+  .doc{max-width:800px;margin:0 auto;padding:80px 28px 110px;font-size:18px;line-height:1.7}
+  .doc h1{font-size:clamp(48px,8vw,84px)}
+  .doc .updated{color:var(--dim);font-size:15px;margin:16px 0 44px}
+  .doc h2{font-size:clamp(28px,3.4vw,38px);margin:52px 0 14px}
+  .doc p+p,.doc p+ul,.doc ul+p{margin-top:14px}
+  .doc ul{padding-left:22px}
+  .doc li+li{margin-top:8px}
+  .doc li::marker{color:var(--mint)}
+  .doc strong{color:var(--cream)}
+  .doc a{color:var(--mint)}
 </style>
 </head>
 <body>
+
 <header>
-  <nav class="bar" aria-label="Principal">
-    <a href="/" aria-label="Only Dominos, inicio"><img src="assets/logo.png" alt="Only Dominos" width="1200" height="578"></a>
-    <a class="back" href="/">Volver al sitio</a>
+  <nav class="wrap nav" aria-label="Principal">
+    <a href="/" aria-label="Only Dominos, inicio"><img class="logo" src="/assets/logo.png" alt="Only Dominos" width="1200" height="578"></a>
+    <div class="nav-links">
+      <a href="/#como-se-juega">Cómo se juega</a>
+      <a href="/tienda/">Tienda</a>
+      <a class="btn btn-cream" href="/demo/">Jugar</a>
+    </div>
   </nav>
 </header>
 
-<main>
+<main class="doc">
   <h1>Política de privacidad</h1>
   <p class="updated">Última actualización: 8 de diciembre de 2026</p>
 
@@ -112,6 +108,12 @@
   <p>Si tienes preguntas, escríbenos a <a href="mailto:losiconosdelabachata@gmail.com">losiconosdelabachata@gmail.com</a>.</p>
 </main>
 
-<footer>© 2026 Only Dominos · Sin apuestas y sin valor monetario real</footer>
+<footer>
+  <div class="wrap">
+    <img class="logo" src="/assets/logo.png" alt="Only Dominos" width="1200" height="578" loading="lazy">
+    <p class="powered">Powered by Mela&nbsp;Group &amp; Eclat&nbsp;Universe</p>
+    <p class="legal">© 2026 Only Dominos · Sin apuestas y sin valor monetario real. <a href="/tienda/">Tienda</a></p>
+  </div>
+</footer>
 </body>
 </html>
