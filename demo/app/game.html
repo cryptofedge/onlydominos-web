@@ -33,14 +33,8 @@
   document.addEventListener('click', goLandscape);
 })();
 </script>
-<style>
-  #rotate-hint{display:none;position:fixed;top:0;left:0;right:0;z-index:99999;background:rgba(3,55,26,0.95);color:#ffffff;
-    font-family:system-ui,sans-serif;font-size:13px;text-align:center;padding:9px 12px;letter-spacing:.02em;}
-  @media (orientation: portrait) and (max-width: 900px){ #rotate-hint{display:block;} }
-</style>
 </head>
 <body>
-<div id="rotate-hint">Gira tu teléfono para jugar en pantalla completa</div>
 <main id="stage"><div id="game-canvas"></div><div id="ui"></div><div id="loading" class="loading">Only Dominos<small>Preparando la mesa…</small></div></main>
 </body>
 </html>
