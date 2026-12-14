@@ -68,6 +68,8 @@ short `<style>` block. Change colours and type in `site.css`, not page by page.
 ## Game rules (as built in October 2026)
 
 - Pase corrido **+25**: you play, the other three (partner included) pass, and you can still play. Not on a tranque.
+- Pase de salida **+25**: the tile that opens the hand makes the next player pass and the opener's partner plays. If the
+  partner passes too it is worth nothing (all three passing is one pase corrido). Pairs only, Latino only.
 - Me acuesto **+50**: going out with a double (including the double blank). No official rulebook defines it; this
   interpretation comes from *acostarse* = playing a double. Change it in `src/rules.ts` if the table plays it differently.
 - Capicúa **+25**: going out with a non-double that fits both open ends.

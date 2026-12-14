@@ -75,7 +75,7 @@ Dominó por parejas, en una mesa de madera como la ves desde tu silla, con ficha
 
 TUS REGLAS
 • Por parejas, o todos contra todos: cada quien juega por su cuenta contra la computadora
-• Modo Latino, con bonos: pase corrido (25), me acuesto (50) y capicúa (25)
+• Modo Latino, con bonos: pase corrido (25), pase de salida (25), me acuesto (50) y capicúa (25)
 • Modo Clásico: solo cuentan los puntos
 • Tranque por pareja o individual
 • Juega a 100, 150 o 200 puntos
