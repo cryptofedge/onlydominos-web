@@ -98,5 +98,7 @@ Bluetooth speakers; custom domino sets and domino tables are not on Printify, so
   says "Ir a la tienda" and the form disappears.
 - Payments, addresses and shipping happen on Printify, never on this site; the privacy page's "La tienda" section says so.
   Keep it true if the shop ever moves (for example to Shopify).
-- The game itself stays free with no purchases; don't link the shop from inside the game without updating the Play Store
-  declarations first.
+- The game itself stays free with no purchases. The **web** game links the shop: a "Tienda" button on the front page and in
+  the lobby, and a bag icon at the table (`game-web/src/shop.ts`, same `STORE_URL`). It never shows inside the Play Store
+  app (a TWA, spotted by its `android-app://` referrer) or on the old site; update the Play Store declarations before
+  ever showing it there.
