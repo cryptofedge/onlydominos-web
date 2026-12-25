@@ -36,6 +36,12 @@
   .gate .panel > p{margin:8px 0 20px}
   .error{display:none;font-size:15px;font-weight:600;color:#b3261e}
   .error.show{display:block}
+  /* The eye shows what you typed (and hides it again). */
+  .pw-wrap{position:relative}
+  .pw-wrap input{width:100%;padding-right:58px}
+  .pw-eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:22px;background:transparent;color:var(--green-dark);cursor:pointer}
+  .pw-eye:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+  .pw-eye svg{width:24px;height:24px}
   .back{display:block;margin-top:18px;text-align:center;font:700 16px var(--display);letter-spacing:.14em;text-transform:uppercase}
 </style>
 </head>
@@ -47,7 +53,10 @@
       <p>El juego todavía está en pruebas. Escribe la contraseña de acceso para entrar.</p>
       <form id="gate-form" class="form" autocomplete="off">
         <label for="pw">Contraseña de acceso</label>
-        <input type="password" id="pw" autofocus>
+        <div class="pw-wrap">
+          <input type="password" id="pw" autofocus autocapitalize="off" autocorrect="off" spellcheck="false">
+          <button type="button" class="pw-eye" id="pw-eye" aria-label="Mostrar contraseña" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button>
+        </div>
         <div class="error" id="err" role="alert">Esa no es la contraseña. Prueba otra vez.</div>
         <button type="submit" class="btn btn-green">Entrar</button>
       </form>
@@ -56,12 +65,22 @@
   </main>
 
 <script>
+  var EYE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>', EYE_OFF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7c2 0 3.7.7 5.1 1.6M22 12s-3.6 7-10 7c-2 0-3.7-.7-5.1-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/><path d="m3 3 18 18"/></svg>';
+  document.getElementById('pw-eye').addEventListener('click', function(){
+    var pw = document.getElementById('pw'), show = pw.type === 'password';
+    pw.type = show ? 'text' : 'password';
+    this.innerHTML = show ? EYE_OFF : EYE;
+    this.setAttribute('aria-pressed', show ? 'true' : 'false');
+    this.setAttribute('aria-label', show ? 'Ocultar contraseña' : 'Mostrar contraseña');
+    pw.focus();
+  });
   document.getElementById('gate-form').addEventListener('submit', function(e){
     e.preventDefault();
     var val = document.getElementById('pw').value;
     if (val === 'ElMini2026$') {
       sessionStorage.setItem('lmdd_demo_auth', '1');
-      window.location.href = 'app/game.html';
+      // A friend's invite (?mesa=CODE) goes through to the game.
+      window.location.href = 'app/game.html' + window.location.search;
     } else {
       document.getElementById('err').classList.add('show');
     }
